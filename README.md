@@ -63,9 +63,9 @@ Consultez le [mur des pannes](https://liliasfaxi.github.io/git-tp-dauphine/panne
 ## Ce qui reste à faire
 
 - [x] Mettre le projet en ligne
-- [ ] Ajouter mes fichiers
-- [ ] Personnaliser les couleurs
-- [ ] Déployer le site
+- [x] Ajouter mes fichiers
+- [x] Personnaliser les couleurs
+- [x] Déployer le site
 
 ---
 
