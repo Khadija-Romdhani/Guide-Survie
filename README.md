@@ -40,9 +40,12 @@ Ajoutez votre ligne à la fin de cette liste, en respectant le format.
 - Lilia Sfaxi — enseignante
 
 <!-- ===== AJOUTEZ VOTRE NOM CI-DESSOUS ===== -->
-- Khadija Romdhani — étudiante
+-Khadija Romdhani - étudiante
 -Neziha Ben Ammar - étudiante 
--Amna arbi - étudiante 
+-Amna arbi        - étudiante  
+-Salima rayeni    - étudiante
+-Cyrine moalla    - étudiante
+
 <!-- ===== FIN DES CONTRIBUTEURS ===== -->
 
 
