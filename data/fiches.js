@@ -84,35 +84,7 @@ const FICHES = [
     auteur: "L'équipe pédagogique"
   },
 
-  {
-    titre: " Ma première fiche",
-    categorie: "Vie pratique",
-    texte: "Un conseil utile, en une ou deux phrases.",
-    auteur: "Amna"
-  },
-
-  {
-    titre: "Ma deuxième fiche",
-    categorie: "Bons plans",
-    texte: "Un autre conseil.",
-    auteur: "Amna"
-  },
-
-  {
-    titre: "ma 3 fiche",
-    categorie: "Bons plans",
-    texte: "Un autre conseil.",
-    auteur: "Amna"
-  },
-
-  {
-    titre: "Organiser ses révisions efficacement",
-    categorie: "Méthodes de travail",
-    texte: "Divisez vos séances de travail en blocs de 45 minutes suivis d'une pause de 10 minutes. Rédigez des fiches synthétiques pour les formules clés",
-    auteur: "Amna"
-  },
-
-  {
+    {
     titre: "Arriver avant 8h30",
     categorie: "Transport",
     texte: "Entre 8h30 et 9h, le trajet double de durée. Partir vingt minutes plus tôt vous en fait gagner quarante.",
@@ -176,9 +148,9 @@ const FICHES = [
   },
 
   {
-    titre: "Le distributeur du deuxième",
-    categorie: "Vie pratique",
-    texte: "Il rend la monnaie. Celui du rez-de-chaussée, non.",
+    titre: "Évitez de parler en classe",
+    categorie: "Vie étudiante",
+    texte: "Discuter pendant le cours donne tout de suite une mauvaise impression aux profs. Gardez vos histoires pour la pause, ça vous évitera d'être repérés dès le début.",
     auteur: "cyrine"
   }, 
 
@@ -227,9 +199,9 @@ const FICHES = [
   // ===== AJOUTEZ VOS FICHES CI-DESSOUS =====
 
   {
-    titre: "Le distributeur du deuxième",
-    categorie: "Vie pratique",
-    texte: "Il rend la monnaie. Celui du rez-de-chaussée, non.",
+    itre: "Courir au Belvédère tôt",
+    categorie: "Sport & Plein air",
+    texte: "Allez-y avant 9h du matin : l'air est frais et les allées sont calmes. L'après-midi, il y a beaucoup trop de monde pour faire son footing tranquille.",
     auteur: "amna"
   },
 
@@ -243,14 +215,14 @@ const FICHES = [
  {
     titre: "Etre à jour",
     categorie: "Côté académique",
-    texte: "il faut etre à jour pour bien réussir les devoirs",
+    texte: "Il faut être à jour pour bien réussir les devoirs. Il faut éviter d'être débordé",
     auteur: "Selima"
   },
 
   {
-    titre: "Le distributeur du deuxième",
-    categorie: "Vie pratique",
-    texte: "Il rend la monnaie. Celui du rez-de-chaussée, non.",
+    titre: "Rejoindre un club",
+    categorie: "Vie associative",
+    texte: "C'est le meilleur moyen de rencontrer du monde et de bien s'intégrer. En plus, on participe à plein de projets et d'événements super intéressants.",
     auteur: "Neziha"
   },
 
