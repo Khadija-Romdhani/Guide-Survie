@@ -1,10 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,300..500&display=swap');
 :root {
-  --couleur-fond: #E6E9E4;
-  --couleur-accent:#6A3B8F;
-  --couleur-carte: #FBFAF7;
-  --couleur-texte: #2C4A7C;
-  --couleur-discret: #6E6C66;
+  --couleur-fond: #FFB6C1;
+  --couleur-accent:#d0477c;
+  --couleur-carte: #f9d4d9;
+  --couleur-texte: #80062e;
+  --couleur-discret: #442e32;
   --couleur-ligne: #D2D6CE;
 
   /* Les polices du site */
@@ -36,14 +36,10 @@ body {
   font-family: var(--police-texte);
   color: var(--couleur-texte);
 
-  /* Le fond imite une feuille de papier quadrillé */
-  background-color: var(--couleur-fond);
-  background-image:
-    linear-gradient(var(--couleur-ligne) 1px, transparent 1px),
-    linear-gradient(90deg, var(--couleur-ligne) 1px, transparent 1px);
-  background-size: 28px 28px;
-}
-
+  /* Le fond est un motif de petits cœurs */
+background-color: var(--couleur-fond);
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath d='M27 41 C20 36 20 30 24 29 C26 28.5 27 30 27 31 C27 30 28 28.5 30 29 C34 30 34 36 27 41 Z' fill='%23ffffff' fill-opacity='0.6'/%3E%3C/svg%3E");
+background-size: 80px 80px;
 
 /* ===== 2. L'EN-TÊTE DU SITE ============================== */
 
@@ -259,4 +255,20 @@ button:focus-visible {
     transform: none;
     transition: none;
   }
+}
+
+/* ===== 9. ÉTOILES DU CURSEUR ============================= */
+
+.etoile-curseur {
+  position: absolute;
+  pointer-events: none;   /* n'empêche pas de cliquer */
+  z-index: 9999;
+  line-height: 1;
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.25);
+  animation: etoile-disparait 0.7s ease-out forwards;
+}
+
+@keyframes etoile-disparait {
+  from { opacity: 1; transform: scale(1); }
+  to   { opacity: 0; transform: scale(0.3) translateY(30px); }
 }

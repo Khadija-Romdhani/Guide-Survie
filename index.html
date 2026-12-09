@@ -48,5 +48,30 @@
 <script src="data/fiches.js"></script>
 <script src="js/script.js"></script>
 
+<script>
+      document.addEventListener('mousemove', function (e) {
+        const etoile = document.createElement('div');
+        etoile.classList.add('etoile-curseur');
+        etoile.textContent = '✦';
+
+        const offsetX = (Math.random() - 0.5) * 16;
+        const offsetY = (Math.random() - 0.5) * 16;
+        etoile.style.left = (e.pageX + offsetX) + 'px';
+        etoile.style.top = (e.pageY + offsetY) + 'px';
+
+        const taille = Math.random() * 10 + 14 + 'px';
+        const couleurs = ['#FFD700', '#FFF3A1', '#FFFFFF', '#F5C518'];
+        etoile.style.fontSize = taille;
+        etoile.style.color = couleurs[Math.floor(Math.random() * couleurs.length)];
+
+        document.body.appendChild(etoile);
+
+        setTimeout(() => {
+          etoile.remove();
+        }, 700);
+      });
+    </script>
+  </body>
+</html>
 </body>
 </html>
