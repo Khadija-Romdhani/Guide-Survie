@@ -48,6 +48,8 @@ Ajoutez votre ligne à la fin de cette liste, en respectant le format.
 
 ```
 ---
+## Remerciements
+Merci au groupe partenaire le groupe 5 et 7 pour leurs contributions, leurs retours et les fiches partagées.
 
 ## En cas de problème
 
